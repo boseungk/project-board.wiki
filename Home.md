@@ -1,7 +1,7 @@
 Welcome to the project-board wiki!
 
 ## 프로젝트 이름
-[펀더링](www.google.com)
+
 
 ## 프로젝트 설명
 
