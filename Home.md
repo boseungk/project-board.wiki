@@ -1,4 +1,3 @@
-
 <div align="center">
     <img alt="fundering" src="https://github.com/Step3-kakao-tech-campus/Team13_BE/assets/79629515/f97d4de1-4fb5-4de4-ab99-18203287a98f" width="40%">
 </div>
